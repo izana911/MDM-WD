@@ -1,0 +1,56 @@
+> *SAMPLE INTERNAL PRACTICAL EXAMINATION TASK DETAILS*
+
+_*This is just a Sample Task for your reference!*_
+
+====================================================================
+MDM - Web Fundamentals & Basic Frontend Design (N-MDMWD301P)
+Practical Examination Task #05
+====================================================================
+
+*TASK TITLE:*
+Online Course Explorer
+
+*OBJECTIVE:*
+Design and build a responsive, interactive single-page web application for
+"Online Course Explorer" using semantic HTML5, the provided offline Tailwind CSS file
+(tailwind.min.css), the supplied images in the images/ folder, and vanilla
+JavaScript.
+
+*MINIMUM REQUIRED SECTIONS:*
+1. Responsive Navbar:
+   - Institute name + links (Home, Courses, Enroll Now, Contact)
+   - Must adapt cleanly across mobile and desktop screens.
+
+2. Header / Hero Section with Header Image:
+   - Display the topic heading (<h1>) and a brief tagline/call-to-action.
+   - Use the supplied hero image: images/course-hero.jpg
+
+3. Responsive Cards Grid (using Tailwind CSS Breakpoints):
+   - Arrange 3 cards using Tailwind responsive grid classes
+     (e.g., grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6).
+     - Card 1: Web Development Bootcamp (Image: images/course-web.jpg) — 12 Weeks / Beginner to Advanced — Rs. 15,000 per learner.
+     - Card 2: Data Science Fundamentals (Image: images/course-data.jpg) — 10 Weeks / Python & Analytics — Rs. 18,000 per learner.
+     - Card 3: UI/UX Design Sprint (Image: images/course-design.jpg) — 6 Weeks / Design thinking & prototyping — Rs. 9,000 per learner.
+
+4. JavaScript-Based Form with Validation & Dynamic DOM Feedback:
+   - Course Enrollment Form (Learner Name, Email, Course Select, Number of Seats)
+     with JavaScript validation (valid email, seats between 1 and 15) and
+     estimated course fee output.
+   - Prevent default submission on invalid input, show clear inline/alert
+     error messages, and update the DOM dynamically on valid submission.
+
+5. Footer:
+   - Student helpline, office hours, and copyright notice.
+
+*SUPPLIED RESOURCES IN THIS PACKAGE:*
+* index.html        (Starter HTML file with attached tailwind.min.css & <h1>)
+* tailwind.min.css  (Offline Tailwind CSS file - DO NOT rely on internet CDN)
+* images/           (images/course-hero.jpg, images/course-web.jpg,
+                     images/course-data.jpg, images/course-design.jpg)
+* task-name.txt     (This task statement)
+
+*INSTRUCTIONS:*
+* Work independently without internet access.
+* Use semantic HTML tags (<header>, <nav>, <main>, <section>, <form>, <footer>).
+* Ensure there are no console errors before submission.
+====================================================================
